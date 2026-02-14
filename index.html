@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day ❤️</title>
+    <meta name="description" content="A special Valentine's Day message for someone special">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-background">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <!-- Floating Hearts Container -->
+    <div id="hearts-container"></div>
+
+
+    <!-- Music Player -->
+    <div class="music-player" id="music-player">
+        <button id="music-toggle" class="music-btn">
+            <span class="music-icon playing">🎵</span>
+            <span class="music-icon paused">🔇</span>
+        </button>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="bg-music" loop>
+        <source src="jeni.mp3" type="audio/mpeg">
+        <!-- INSTRUKSI: Tambahkan file musik Anda dengan nama 'romantic-song.mp3' 
+             di folder yang sama dengan index.html, atau ubah src di atas sesuai nama file Anda -->
+    </audio>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Opening Screen -->
+        <div id="opening-screen" class="screen active">
+            <div class="opening-content">
+                <h1 class="glowing-text">For Someone Special to Dbubuw ✨</h1>
+                <div class="heart-pulse">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M50,90 C50,90 10,60 10,35 C10,20 20,10 30,10 C40,10 50,20 50,30 C50,20 60,10 70,10 C80,10 90,20 90,35 C90,60 50,90 50,90 Z" fill="url(#heartGradient)"/>
+                        <defs>
+                            <linearGradient id="heartGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#ff6b9d;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#c94b8b;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <button id="start-button" class="btn-primary">
+                    <span>Open</span>
+                    <div class="button-sparkle"></div>
+                </button>
+            </div>
+        </div>
+
+        <!-- Main Message Screen -->
+        <div id="message-screen" class="screen">
+            <div class="message-content">
+                <h2 class="title-animated">Happy Valentine's Day! 💕</h2>
+                
+                <!-- Interactive Letter -->
+                <div class="letter-container">
+                    <div class="letter" id="interactive-letter">
+                        <div class="letter-seal">
+                            <div class="seal-heart">❤️</div>
+                        </div>
+                        <div class="letter-paper">
+                            <div class="letter-header">
+                                <p class="letter-date">14 Februari 2026</p>
+                            </div>
+                            <div class="letter-body">
+                                <p class="greeting">For Jennifer Sutjiadi,</p>
+                                
+                                <p>Selamat Valentine yang kedua bersama aku yaa Babyy, jujur aku seneng bisa ngerayainn lagii sama kamuuu huhuhuu</p>
+                                
+                                <p>Walaupun kita udah LDR sangat sangat lamaaa, dan aku udah sangat kangen banget sama kamuuu. tapi kita masih saling sayang hehee</p>
+                                
+                                <p>Thankyouuu udah ada dan semoga kita bisa menjadi lebih baik lagi kedepannya</p>
+                                
+                                <p>Happy Valentine's Day Babyy</p>
+                                
+                                <p class="signature">With Love,<br><span class="signature-name">Dbubuw</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Love Counter -->
+                <div class="love-counter">
+                    <h3>Our LOVE 💖</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="love-progress"></div>
+                        <span class="progress-text" id="love-percentage">0%</span>
+                    </div>
+                    <button id="increase-love" class="btn-secondary">ADD the Love ya baby hehe! 💕</button>
+                </div>
+
+                <!-- Interactive Reasons -->
+                <div class="reasons-container">
+                    <h3>Little Reasons Why I Can’t Stop Loving You💞</h3>
+                    <div class="reasons-grid">
+                        <div class="reason-card" data-reason="1">
+                            <div class="reason-icon">😊</div>
+                            <h4>Your Smile</h4>
+                            <p>Senyum kamu tuh manis bangett, apalagi ada yang nyolok kedalem pipinya wkwkw</p>
+                        </div>
+                        <div class="reason-card" data-reason="2">
+                            <div class="reason-icon">💪</div>
+                            <h4>Disiplinn PUOL</h4>
+                            <p>Gilaa yee, gara gara sama kamu nilaiku jadi naik karena aku ngerasa kya ih masa aku pokee gitu klh sma kamu</p>
+                        </div>
+                        <div class="reason-card" data-reason="3">
+                            <div class="reason-icon">🌟</div>
+                            <h4>Kamuu Unik</h4>
+                            <p>gatau ya lebih ke autis sih WKWKWK, kamu bisa mengimbangi keautisan ku</p>
+                        </div>
+                        <div class="reason-card" data-reason="4">
+                            <div class="reason-icon">❤️</div>
+                            <h4>Your Love</h4>
+                            <p>kamuu sangat sayang sama akuu, kamu perhatian pake banget kalau aku sakitt, i love thatt huhu</p>
+                        </div>
+                        <div class="reason-card" data-reason="5">
+                            <div class="reason-icon">👀</div>
+                            <h4>Mata kamu</h4>
+                            <p>Iyaaa, mata kamu tuhh cantik banget aku suka liatnya dari kita SMA</p>
+                        </div>
+                        <div class="reason-card" data-reason="6">
+                            <div class="reason-icon">✨</div>
+                            <h4>Semuanya</h4>
+                            <p>karenaa kamu adalah Jennifer, n i lovee everything bout you Babyy</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Question -->
+                <div class="question-container">
+                    <h3>Are you love me too??????</h3>
+                    <div class="button-group">
+                        <button id="btn-yes" class="btn-choice btn-yes">Iya Dong! 💖</button>
+                        <button id="btn-no" class="btn-choice btn-no">Ga kocak</button>
+                    </div>
+                    <div id="response-message" class="response-message"></div>
+                </div>
+
+                <!-- Confetti Container -->
+                <div id="confetti-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Element (Optional - you can add a romantic song) -->
+    <!-- <audio id="bg-music" loop>
+        <source src="romantic-song.mp3" type="audio/mpeg">
+    </audio> -->
+
+    <script src="script.js"></script>
+</body>
+</html>
